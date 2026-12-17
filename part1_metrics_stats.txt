@@ -1,0 +1,5 @@
+{
+  "total": 89,
+  "critical_cpu": 7,
+  "critical_ram": 7
+}
